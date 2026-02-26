@@ -186,7 +186,11 @@ $
 Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (dev)
 $ git switch -c ft/setup
 Switched to a new branch 'ft/setup'
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
 
+```
+## Question 6:
+```bash
 Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
 $ touch Test.java
 
@@ -219,5 +223,50 @@ $ git commit -m"feat: add basic Test class with simple name validation logic"
  create mode 100644 src/test/java/Test.java
 
 Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+```
 
+## Question 7:
+```bash
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ git status
+On branch ft/setup
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   src/test/java/Test.java
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ git stash
+Saved working directory and index state WIP on ft/setup: d01ecb1 Add the command history of question 5
+
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ 
+```
+
+## Question 8:
+
+```bash
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ git stash list
+stash@{0}: WIP on ft/setup: d01ecb1 Add the command history of question 5
+
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ git stash apply stash{0}
+error: stash{0} is not a valid reference
+
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ git stash apply stash@{0}
+On branch ft/setup
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   README.md
+        modified:   src/test/java/Test.java
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (ft/setup)
+$ 
 ```
