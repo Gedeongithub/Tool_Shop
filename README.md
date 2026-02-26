@@ -181,3 +181,7 @@ $ git branch
 Gedeon@DESKTOP-V5U1KDO MINGW64 ~/Desktop/Tool_Shop (dev)
 $ 
 ```
+## Question 5 [ft/setup] creation
+```bash
+
+```
